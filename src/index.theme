@@ -1,6 +1,6 @@
 [Icon Theme]
-Name=Orbital OS
-Comment=Orbital OS style icon theme for Linux.
+Name=Orbital
+Comment=Orbital style icon theme for Linux.
 Inherits=hicolor,breeze
 Example=folder
 
