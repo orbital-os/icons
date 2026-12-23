@@ -13,8 +13,8 @@ endif()
 set(CMAKE_INSTALL_LIBDIR "lib" CACHE PATH "Object code libraries")
 include(GNUInstallDirs)
 
-set(DOT_THEME_NAME "Dot")
-set(DOT_ICON_INSTALL_DIR "${CMAKE_INSTALL_DATADIR}/icons")
+set(ORBITAL_THEME_NAME "Dot")
+set(ORBITAL_ICON_INSTALL_DIR "${CMAKE_INSTALL_DATADIR}/icons")
 
 configure_file(
   "${CMAKE_CURRENT_SOURCE_DIR}/cmake/install-theme.cmake.in"

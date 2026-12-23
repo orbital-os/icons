@@ -1,7 +1,7 @@
 set(_dot_source_dir "@CMAKE_CURRENT_SOURCE_DIR@")
 set(_dot_install_root
-    "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/@DOT_ICON_INSTALL_DIR@")
-set(_dot_theme_name "@DOT_THEME_NAME@")
+    "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/@ORBITAL_ICON_INSTALL_DIR@")
+set(_dot_theme_name "@ORBITAL_THEME_NAME@")
 
 function(_dot_copy_contents source_dir destination_dir)
   file(MAKE_DIRECTORY "${destination_dir}")
